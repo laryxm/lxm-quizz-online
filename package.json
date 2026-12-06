@@ -1,0 +1,15 @@
+{
+  "name": "lxm-quizz-online",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/build.mjs && node scripts/dev-server.mjs",
+    "dev": "node scripts/build.mjs && node scripts/dev-server.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node tests.cjs && node tests/rooms.mjs"
+  },
+  "description": "Projeto pessoal: quiz local multiplayer por salas, com perguntas e respostas em tempo real.",
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}
